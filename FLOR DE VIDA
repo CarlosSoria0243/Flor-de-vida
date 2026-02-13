@@ -1,0 +1,40 @@
+Para esta pequeña practica el profesor nos envio un documento , el cual contenia la inofrmacion de como realizaremos la siguiente practica 
+Primero indentificar la base matematica, con ayuda de IA pudimos en entender el como funciona 
+Para posicionar cualquier objeto en un círculo (como los centros de los círculos periféricos
+de nuestra figura), no usamos coordenadas X e Y de forma directa, sino coordenadas
+polares (r, Ɵ).
+Debemos convertir esas coordenadas polares
+a Cartesianas usando las funciones trigonométricas básicas:
+Algoritmo de la Práctica (Paso a Paso)Pasos para crear los círculos en Blender usando Python
+1. Abrir Blender
+Primero abrimos Blender en la computadora.
+2. Ir al área de Scripting
+En la parte superior de Blender:
+Hacemos clic en la pestaña Scripting.
+Se abrirá el editor de texto donde podemos escribir código en Python.
+3. Crear un nuevo script
+Presionamos New para crear un archivo nuevo.
+Pegamos el código en el editor.
+4. Limpiar la escena
+El código primero elimina todos los objetos que estén en la escena para empezar desde cero.
+Esto se hace con:Seleccionar todos los objetos.Borrarlos.Así evitamos que haya figuras anteriores.
+5. Definir las variables
+Después se crean tres variables importantes:
+radio = 3 → Tamaño de los círculos.
+angulo_actual = 0 → Ángulo inicial.
+paso_angular = 60 → Cantidad que aumentará el ángulo cada vez.
+Como 360 ÷ 60 = 6, se crearán 6 círculos alrededor.
+6. Crear el círculo central
+Se crea un círculo en el centro (0,0,0) usando el radio definido.
+Este será el círculo principal.
+7. Crear los círculos alrededor
+Se usa un ciclo while para repetir el proceso varias veces.
+En cada repetición:
+Se calcula la posición usando seno y coseno.
+Se crea un círculo en esa nueva posición.
+Se aumenta el ángulo 60 grados.
+Esto se repite hasta llegar a 360 grados.
+8. Ejecutar el script
+Finalmente:
+Presionamos el botón Run Script y Automáticamente aparecerán los 7 círculos (1 central y 6 alrededor)., tambien podemos interactuar de diferentes formas 
+Automáticamente aparecerán los 7 círculos (1 central y 6 alrededor).
